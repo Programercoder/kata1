@@ -1,12 +1,13 @@
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-public class Departament {
+public class Department {
     private List<Person> members;
     private Person boss;
 
-    public Departament(List<Person> members, Person boss) {
-        this.members = members;
+    public Department(Person boss) {
+        this.members = new ArrayList<>();
         this.boss = boss;
     }
 
@@ -14,6 +15,7 @@ public class Departament {
         if (members.contains(member)) {
             System.out.println("Ya es miembro del departamento");
         } else {
+            members.add(member);
             System.out.println("Añadido con exito");
         }
     }
@@ -21,7 +23,7 @@ public class Departament {
     @Override
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
-        Departament that = (Departament) o;
+        Department that = (Department) o;
         return Objects.equals(members, that.members);
     }
 
@@ -47,7 +49,7 @@ public class Departament {
     }
 
     public void printInfo() {
-        System.out.println("boss: " boss.toString() + "\n");
+        System.out.println("boss: " + boss.toString() + "\n");
 
         members.stream().forEach( m->System.out.println(m.toString() + "\n"));
     }
