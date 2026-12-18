@@ -3,15 +3,15 @@ import java.util.List;
 import java.util.Objects;
 
 public class Department {
-    private String boss;
+    private Person boss;
     private List<Person> members;
 
-    public Department(String person) {
+    public Department(Person person) {
         this.boss = person;
         this.members = new ArrayList<>();
     }
 
-    public String getBoss() {
+    public Person getBoss() {
         return boss;
     }
 
@@ -19,7 +19,7 @@ public class Department {
         return members;
     }
 
-    public void setBoss(String boss) {
+    public void setBoss(Person boss) {
         this.boss = boss;
     }
 
