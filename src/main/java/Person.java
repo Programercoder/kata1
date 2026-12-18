@@ -26,8 +26,8 @@ public class Person {
     @Override
     public String toString() {
         return "Person{" +
-                "age=" + age +
-                ", name='" + name + '\'' +
+                "name='" + name + '\'' +
+                ", age=" + age +
                 '}';
     }
 }
